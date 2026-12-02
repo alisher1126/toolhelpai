@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="ToolHelp — a smarter workspace for AI tools, creative work and productivity.">
+  <title>ToolHelp — Your AI workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ToolHelp home"><span class="brand-mark">✦</span><span>toolhelp<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#tools">Explore tools</a><a href="#how">How it works</a><a href="#plans">Plans</a>
+    </nav>
+    <div class="top-actions">
+      <button class="text-btn" id="loginBtn">Log in</button>
+      <button class="button button-small" id="signupBtn">Get started <span>↗</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> ONE WORKSPACE. MANY POSSIBILITIES.</div>
+      <h1>Make your next big idea<br><span class="gradient-text">happen with AI.</span></h1>
+      <p class="hero-copy">A growing collection of smart tools to help you write, build, create and get more done — all in one place.</p>
+      <div class="hero-actions">
+        <a class="button" href="#tools">Explore AI tools <span>→</span></a>
+        <a class="secondary-btn" href="#how"><span class="play-icon">▶</span> See how it works</a>
+      </div>
+      <div class="hero-note"><span class="tiny-stars">✦ ✦ ✦</span> Your ideas deserve a smarter workflow.</div>
+      <div class="orb orb-a"></div><div class="orb orb-b"></div>
+    </section>
+
+    <section class="stats-strip" aria-label="Platform highlights">
+      <div><strong>01</strong><span>One simple workspace</span></div>
+      <div><strong>AI</strong><span>Tools for everyday work</span></div>
+      <div><strong>∞</strong><span>Room to create and grow</span></div>
+    </section>
+
+    <section class="tools-section section-wrap" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE TOOLKIT</div><h2>Find the right tool<br><span class="muted-gradient">for your next move.</span></h2></div>
+        <p>Explore focused tools for the work you do every day. More tools can be added as the platform grows.</p>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span>⌕</span><input id="toolSearch" type="search" placeholder="Search tools..." autocomplete="off"><kbd>⌘ K</kbd></label>
+        <div class="filter-pills" id="filters">
+          <button class="filter active" data-filter="All">All tools</button>
+          <button class="filter" data-filter="Writing">Writing</button>
+          <button class="filter" data-filter="Build">Build</button>
+          <button class="filter" data-filter="Marketing">Marketing</button>
+          <button class="filter" data-filter="Creative">Creative</button>
+        </div>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool-card featured" data-category="Build" data-name="AI Website Builder">
+          <div class="card-top"><span class="tool-icon purple">⌘</span><span class="tag">FEATURED</span></div>
+          <h3>AI Website Builder</h3><p>Turn a clear idea into a website draft, layout and content plan.</p>
+          <button class="card-link launch-tool" data-tool="AI Website Builder">Explore builder <span>↗</span></button>
+          <div class="card-glow"></div>
+        </article>
+        <article class="tool-card" data-category="Writing" data-name="AI Writer">
+          <div class="card-top"><span class="tool-icon blue">✎</span><span class="card-arrow">↗</span></div>
+          <h3>AI Writer</h3><p>Draft articles, captions, emails and useful everyday content.</p>
+          <button class="card-link launch-tool" data-tool="AI Writer">Open tool <span>↗</span></button>
+        </article>
+        <article class="tool-card" data-category="Marketing" data-name="SEO Assistant">
+          <div class="card-top"><span class="tool-icon cyan">⌕</span><span class="card-arrow">↗</span></div>
+          <h3>SEO Assistant</h3><p>Organize keywords, titles, meta descriptions and content ideas.</p>
+          <button class="card-link launch-tool" data-tool="SEO Assistant">Open tool <span>↗</span></button>
+        </article>
+        <article class="tool-card" data-category="Creative" data-name="Image Studio">
+          <div class="card-top"><span class="tool-icon pink">✧</span><span class="card-arrow">↗</span></div>
+          <h3>Image Studio</h3><p>Plan image concepts and prompts for banners, products and posts.</p>
+          <button class="card-link launch-tool" data-tool="Image Studio">Open tool <span>↗</span></button>
+        </article>
+        <article class="tool-card" data-category="Build" data-name="Code Assistant">
+          <div class="card-top"><span class="tool-icon green">&lt;/&gt;</span><span class="card-arrow">↗</span></div>
+          <h3>Code Assistant</h3><p>Understand code and create HTML, CSS and JavaScript examples.</p>
+          <button class="card-link launch-tool" data-tool="Code Assistant">Open tool <span>↗</span></button>
+        </article>
+        <article class="tool-card" data-category="Marketing" data-name="Social Planner">
+          <div class="card-top"><span class="tool-icon orange">◷</span><span class="card-arrow">↗</span></div>
+          <h3>Social Planner</h3><p>Shape content calendars, post ideas and campaign outlines.</p>
+          <button class="card-link launch-tool" data-tool="Social Planner">Open tool <span>↗</span></button>
+        </article>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>No matching tools. Try another search.</div>
+      <p class="prototype-note">Starter preview: AI generation, accounts and saved projects will be connected to secure backend services in the next development stage.</p>
+    </section>
+
+    <section class="builder-banner section-wrap" id="how">
+      <div class="banner-copy"><div class="eyebrow">A BETTER WAY TO START</div><h2>Less switching.<br><span class="gradient-text">More making.</span></h2><p>Choose a tool, describe what you need and shape the result. ToolHelp is being built to keep your workflow clear and simple.</p><a class="button" href="#tools">Explore the toolkit <span>→</span></a></div>
+      <div class="workflow-card">
+        <div class="workflow-head"><span class="window-dots"><i></i><i></i><i></i></span><span>YOUR WORKSPACE</span><span class="live-pill">PREVIEW</span></div>
+        <div class="workflow-step"><span class="step-icon">✦</span><div><b>Describe your idea</b><small>Start with a simple prompt</small></div><span class="step-check">✓</span></div>
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><span class="step-icon blue-step">▦</span><div><b>Choose a tool</b><small>Pick the workflow that fits</small></div><span class="step-check">✓</span></div>
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><span class="step-icon green-step">↗</span><div><b>Review your result</b><small>Refine before you use it</small></div><span class="step-check">✦</span></div>
+        <div class="mini-prompt"><span>✧</span> Your next idea starts here... <span class="prompt-send">↑</span></div>
+      </div>
+    </section>
+
+    <section class="plans-section section-wrap" id="plans">
+      <div class="eyebrow">SIMPLE START</div><h2>Start creating. <span class="gradient-text">Grow from there.</span></h2>
+      <p class="plans-intro">The planned free experience includes a shared weekly usage allowance. Premium options may be introduced later.</p>
+      <div class="plan-card"><div><span class="plan-label">FREE STARTER</span><h3>Explore ToolHelp</h3><p>Try the tools and discover workflows before upgrading.</p></div><div class="plan-right"><strong>5 <small>uses / week</small></strong><button class="button button-small" id="planSignup">Create free account <span>→</span></button></div></div>
+      <p class="fine-print">Usage rules and plan availability will be confirmed when account and billing features are launched.</p>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#"><span class="brand-mark">✦</span><span>toolhelp<span class="brand-dot">.</span></span></a><span>Build smarter. Create more.</span><span>© <span id="year"></span> ToolHelp</span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-symbol">✦</div><div class="eyebrow">TOOLHELP PREVIEW</div>
+      <h2 id="modalTitle">Welcome to ToolHelp</h2>
+      <p id="modalDescription">This is a design preview. Secure accounts and live AI services will be connected in a later step.</p>
+      <label class="modal-label" for="promptInput">What would you like help with?</label>
+      <textarea id="promptInput" rows="4" placeholder="Describe your idea or task..."></textarea>
+      <button class="button modal-submit" id="previewSubmit">Create preview <span>→</span></button>
+      <p class="modal-result" id="modalResult" aria-live="polite"></p>
+    </section>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
